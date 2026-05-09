@@ -1,16 +1,34 @@
-# mobile_client
+# ForumJob Mobile Client
 
-A new Flutter project.
+This repository contains the **mobile client app** for the
+[forumjobserver](https://github.com/) backend project in your repositories.
 
-## Getting Started
+## About this repository
 
-This project is a starting point for a Flutter application.
+This is a Flutter application that provides the mobile experience for ForumJob.
+It is intended to connect to the `forumjobserver` API and handle common client-side flows such as:
 
-A few resources to get you started if this is your first Flutter project:
+- user sign in / sign up
+- browsing forum or job-related content
+- creating and interacting with posts
+- profile and account-related screens
 
-- [Lab: Write your first Flutter app](https://flutter.dev/docs/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://flutter.dev/docs/cookbook)
+## Project structure (high level)
 
-For help getting started with Flutter, view our
-[online documentation](https://flutter.dev/docs), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- `lib/` - main Flutter/Dart application source code (UI, state, features)
+- `assets/` - app assets such as images, icons, and static resources
+- `android/` - Android platform project files
+- `ios/` - iOS platform project files
+- `test/` - unit/widget tests
+
+## Getting started
+
+1. Install Flutter SDK.
+2. Run `flutter pub get`.
+3. Configure API/base URL to point to your `forumjobserver` deployment.
+4. Run the app with `flutter run`.
+
+## Notes
+
+- This repo is focused on the mobile frontend.
+- Backend APIs, business rules, and persistence are handled in the `forumjobserver` repository.
